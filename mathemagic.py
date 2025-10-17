@@ -45,7 +45,14 @@ def statistics():
         L.append(data)
     L.sort()
     print(L)    
-    stat= input("Now that we are done with listing out our data, what will you like to find\n1. Mean\n2. Median\n3 Mode\n4. Range\n5. Standard deviation\n6. Variance\n")
+    stat= input("Now that we are done with listing out our data, what will you like to find\
+        \n1. Mean\
+            \n2. Median\
+                \n3 Mode\
+                    \n4. Range\
+                        \n5. Standard deviation\
+                            \n6. Variance\n\
+                                ")
     if stat == "1":
         '''If you decide to find the mean of the given data
         The code calculates the sum of all the elements in the list and divide it by their number'''
@@ -90,9 +97,11 @@ def statistics():
 
 
 def Calculus():
+    # This part solves CALCULUS
     print("This part helps in solving problems on Differentiation and Integration")
     x = symbols('x')
-
+    
+    # This part  gets the input
     equation_input = input("What is the equation?: ")
     equation = sympify(equation_input)
 
